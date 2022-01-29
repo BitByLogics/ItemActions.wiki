@@ -5,7 +5,7 @@ The syntax is as follows: `IDENTIFIER:ARG1|ARG2`
 ## Actions
 Action Identifier | Description | Syntax | Example
 ----------------- | ----------- | ------ | -------
-ADD_POTION_EFFECT | Add a potion effect to the player | ADD_POTION_EFFECT:\<TYPE>\|\<DURATION>\|\<AMPLIFIER>\|\<AMBIENT>\|\<PARTICLES> | ADD_POTION_EFFECT:speed\|1000000\|3\|true\|true
+ADD_POTION_EFFECT | Add a potion effect to the player | ADD_POTION_EFFECT:\<TYPE>\|\<AMPLIFIER>\|\<AMBIENT>\|\<PARTICLES> | ADD_POTION_EFFECT:speed\|3\|true\|true
 REMOVE_POTION_EFFECT | Remove a potion effect from the player | REMOVE_POTION_EFFECT:\<TYPE> | REMOVE_POTION_EFFECT:SPEED
 NEGATE_FALL_DAMAGE | Prevents fall damage while equipped | NEGATE_FALL_DAMAGE | NEGATE_FALL_DAMAGE
 SEND_MESSAGE | Send the player a message | SEND_MESSAGE:\<MESSAGE> | SEND_MESSAGE:Hi! Nice
